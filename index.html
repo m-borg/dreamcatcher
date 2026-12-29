@@ -62,6 +62,10 @@
         </header>
         <main>
             <div id="genre-filters" class="genre-filters"></div>
+            <div id="scan-status" class="scan-status hidden" role="status" aria-live="polite">
+                <span id="scan-status-text"></span>
+                <button id="dismiss-scan-status" class="scan-status-close" aria-label="Dismiss message">&times;</button>
+            </div>
             <div id="status-message" class="status-message hidden"></div>
             <div id="movie-grid" class="movie-grid">
                 <!-- Movie posters will be injected here -->
@@ -85,6 +89,11 @@
                     </div>
                 </div>
                 <div id="settings-msg" class="settings-feedback hidden"></div>
+                <div class="settings-group">
+                    <label>Expired Links (404)</label>
+                    <p class="settings-description">Scans your Pixeldrain movie links for expired or deleted (404) files so you can filter them with the <strong>404</strong> pill.</p>
+                    <button id="check-links-btn" class="secondary-btn"><span id="check-links-label">Check 404s</span></button>
+                </div>
                 <div class="settings-group">
                     <label>Metadata & Poster Cache</label>
                     <p class="settings-description">Clearing cache forces Dreamcatcher to re-fetch metadata and posters from TMDB and Pixeldrain on next load.</p>
